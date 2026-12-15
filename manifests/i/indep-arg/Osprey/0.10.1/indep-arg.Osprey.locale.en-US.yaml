@@ -12,12 +12,11 @@ PackageUrl: https://github.com/indep-arg/Osprey
 License: AGPL-3.0-or-later
 LicenseUrl: https://github.com/indep-arg/Osprey/blob/v0.10.1/LICENSE
 Copyright: Copyright (c) 2026 indep-arg
-CopyrightUrl: https://github.com/indep-arg/Osprey/blob/v0.10.1/LICENSE
-ShortDescription: A window for yt-dlp to download videos and music, with nothing to set up.
+ShortDescription: Download video and audio with yt-dlp from a simple window, without setting anything up or opening a terminal.
 Description: |-
-  Osprey is a window for yt-dlp. Paste a link, choose video or audio and the quality, and press Download. It works on every site yt-dlp supports.
-  The first time it opens, it downloads yt-dlp, FFmpeg and Deno, checks them against their published checksums and keeps them up to date. Installed with winget, it keeps them, with its settings and history, in %LOCALAPPDATA%\Osprey, and saves to your Downloads folder.
-  Whole playlists, live streams you can stop at any time, subtitles and SponsorBlock are built in. In English and Spanish.
+  Osprey lets you download video and audio with yt-dlp without opening a terminal. Paste a link, choose video or audio and the quality, and press Download. It works with every site yt-dlp supports.
+  On first launch it downloads yt-dlp, FFmpeg and Deno, checks them against their published checksums and keeps them up to date. Installed with winget, it stores them along with its settings and history in %LOCALAPPDATA%\Osprey, and saves files to your Downloads folder.
+  It can download a whole playlist at once, record a live stream until you stop it, and get subtitles or use SponsorBlock. The interface is in English and Spanish.
 Moniker: osprey
 Tags:
 - audio

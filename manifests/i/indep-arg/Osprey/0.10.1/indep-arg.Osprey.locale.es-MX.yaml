@@ -12,12 +12,11 @@ PackageUrl: https://github.com/indep-arg/Osprey
 License: AGPL-3.0-or-later
 LicenseUrl: https://github.com/indep-arg/Osprey/blob/v0.10.1/LICENSE
 Copyright: Copyright (c) 2026 indep-arg
-CopyrightUrl: https://github.com/indep-arg/Osprey/blob/v0.10.1/LICENSE
-ShortDescription: Una ventana para yt-dlp que descarga videos y música, sin nada que configurar.
+ShortDescription: Descarga videos y audio con yt-dlp desde una ventana sencilla, sin configurar nada ni abrir la terminal.
 Description: |-
-  Osprey es una ventana para yt-dlp. Pega un enlace, elige video o audio y la calidad, y presiona Descargar. Funciona en todos los sitios que admite yt-dlp.
-  La primera vez que se abre descarga yt-dlp, FFmpeg y Deno, los verifica con sus sumas de comprobación publicadas y los mantiene actualizados. Instalado con winget, los guarda junto con su configuración e historial en %LOCALAPPDATA%\Osprey, y descarga en tu carpeta Descargas.
-  Incluye listas de reproducción completas, transmisiones en vivo que puedes detener cuando quieras, subtítulos y SponsorBlock. En español e inglés.
+  Osprey te permite descargar videos y audio con yt-dlp sin abrir la terminal. Pega un enlace, elige video o audio y la calidad, y presiona Descargar. Funciona con todos los sitios que admite yt-dlp.
+  La primera vez que se abre descarga yt-dlp, FFmpeg y Deno, los compara con sus sumas de comprobación publicadas y los mantiene al día. Si lo instalas con winget, los guarda junto con tu configuración e historial en %LOCALAPPDATA%\Osprey, y descarga los archivos en tu carpeta Descargas.
+  Puede bajar una lista de reproducción entera de una vez, grabar una transmisión en vivo hasta que la detengas y traer subtítulos o usar SponsorBlock. La interfaz está en español e inglés.
 Tags:
 - audio
 - descargador
